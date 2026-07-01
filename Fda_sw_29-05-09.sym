@@ -1,0 +1,148 @@
+004     @WRITE_PROGRAM_MEMORY8.P1
+004-005 @READ_PROGRAM_MEMORY8.P2
+008     lcd
+008     PSP_DATA
+015     CCP_1_LOW
+015-016 CCP_1
+016     CCP_1_HIGH
+01B-01C CCP_2
+01B     CCP_2_LOW
+01C     CCP_2_HIGH
+020     @INTERRUPT_AREA
+021     @INTERRUPT_AREA
+022     @INTERRUPT_AREA
+023     @INTERRUPT_AREA
+024     @INTERRUPT_AREA
+025     @INTERRUPT_AREA
+026     @INTERRUPT_AREA
+027     @INTERRUPT_AREA
+028     @TRIS_C
+029-02C tempoalta
+02D-030 tempobaixa
+031-034 periodo
+035-038 borda_de_descida
+039-03C borda_de_subida
+03D-040 frequencia
+041-044 etanolpor
+045-048 tempC
+049-04C fq
+04D-050 old_etanolpor
+051-054 tempCacum
+055-058 tempCmedia
+059     state_main
+05A     old_state_main
+05B     Dupla
+05C     Sequencial
+05D-05E time
+05F-060 tempo_de_zero
+061-062 ciclo
+063-064 rpm
+065-066 temp4
+067-068 temp1
+069-06A temp2
+06B-06C temp
+06D     stepper_state
+06E     position
+06F     tensao
+070     pos2
+071     pos1
+072     loop
+073     temp3
+074     pos3
+075     lcd_init.i
+075     MAIN.@SCRATCH1
+076     lcd_putc.c
+076     lcd_init.@SCRATCH1
+077     @SCRATCH
+078     @SCRATCH
+078     _RETURN_
+079     @SCRATCH
+07A     @SCRATCH
+07B     @SCRATCH
+07C     lcd_gotoxy.x
+07C     @delay_ms1.P1
+07D     lcd_gotoxy.y
+07E     lcd_gotoxy.address
+07F     @INTERRUPT_AREA
+09C.6   C1OUT
+09C.7   C2OUT
+0A0     lcd_gotoxy.@SCRATCH1
+0A1     lcd_send_byte.address
+0A2     lcd_send_byte.n
+0A3     lcd_read_byte.low
+0A3     lcd_send_byte.@SCRATCH1
+0A4     lcd_read_byte.high
+0A4     lcd_send_nibble.n
+0A5     lcd_read_byte.@SCRATCH1
+0FF     @INTERRUPT_AREA
+10D-10E @WRITE_PROGRAM_MEMORY8.P1
+10D-10E @READ_PROGRAM_MEMORY8.P2
+17F     @INTERRUPT_AREA
+1FF     @INTERRUPT_AREA
+27F     @INTERRUPT_AREA
+2FF     @INTERRUPT_AREA
+37F     @INTERRUPT_AREA
+3FF     @INTERRUPT_AREA
+
+ROM Allocation:
+01EE  @delay_ms1
+003C  LCD_INIT_STRING
+0212  lcd_read_byte
+0203  lcd_send_nibble
+0211  lcd_send_byte
+025B  lcd_init
+02A6  lcd_gotoxy
+028D  lcd_putc
+01AC  isr
+01CF  ext_isr
+02CA  MAIN
+0044  @const133
+004D  @const134
+0057  @const135
+0062  @const136
+006E  @const137
+007B  @const138
+0089  @const139
+0099  @const140
+00AA  @const141
+00BC  @const142
+00CF  @const143
+00E3  @const144
+00F8  @const145
+00FE  @const147
+0114  @const148
+012A  @const149
+0141  @const154
+0167  @const155
+018D  @const156
+02CA  @cinit
+
+Project Directory:
+    C:\Documents and Settings\RBA\Desktop\SONDA LAMBDA SIMULATION\
+
+Project Files:
+    Fda_sw_29-05-09.c
+    ..\..\..\..\Arquivos de programas\PICC\devices\16F877A.h
+    ..\..\..\..\Arquivos de programas\PICC\drivers\lcd.c
+
+Units:
+    C:\Documents and Settings\RBA\Desktop\SONDA LAMBDA SIMULATION\Fda_sw_29-05-09.c (main)
+
+Compiler Settings:
+    Processor:      PIC16F877A
+    Pointer Size:   16
+    ADC Range:      0-255
+    Opt Level:      9
+    Short,Int,Long: UNSIGNED: 1,8,16
+    Float,Double:   32,32
+
+Output Files:
+    Errors:      Fda_sw_29-05-09.err
+    Ext Symbols: Fda_sw_29-05-09.esym
+    INHX8:       Fda_sw_29-05-09.hex
+    Symbols:     Fda_sw_29-05-09.sym
+    List:        Fda_sw_29-05-09.lst
+    Debug/COFF:  Fda_sw_29-05-09.cof
+    Project:     Fda_sw_29-05-09.PJT
+    Call Tree:   Fda_sw_29-05-09.tre
+    Statistics:  Fda_sw_29-05-09.sta

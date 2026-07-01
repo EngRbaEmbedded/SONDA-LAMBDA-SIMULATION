@@ -1,0 +1,19 @@
+>>> Warning 202 "Fda_sw_29-05-09.c" Line 22(25,34): Variable never used:   tempoalta
+>>> Warning 202 "Fda_sw_29-05-09.c" Line 22(38,48): Variable never used:   tempobaixa
+>>> Warning 202 "Fda_sw_29-05-09.c" Line 23(7,17): Variable never used:   frequencia
+>>> Warning 202 "Fda_sw_29-05-09.c" Line 23(29,38): Variable never used:   etanolpor
+>>> Warning 202 "Fda_sw_29-05-09.c" Line 23(38,40): Variable never used:   fq
+>>> Warning 202 "Fda_sw_29-05-09.c" Line 23(42,55): Variable never used:   old_etanolpor
+>>> Warning 202 "Fda_sw_29-05-09.c" Line 23(68,78): Variable never used:   tempCmedia
+>>> Warning 202 "Fda_sw_29-05-09.c" Line 24(43,48): Variable never used:   Dupla
+>>> Warning 202 "Fda_sw_29-05-09.c" Line 24(50,60): Variable never used:   Sequencial
+>>> Warning 202 "Fda_sw_29-05-09.c" Line 25(13,26): Variable never used:   tempo_de_zero
+>>> Warning 202 "Fda_sw_29-05-09.c" Line 25(35,38): Variable never used:   rpm
+>>> Warning 202 "Fda_sw_29-05-09.c" Line 25(40,45): Variable never used:   temp4
+>>> Warning 202 "Fda_sw_29-05-09.c" Line 26(20,33): Variable never used:   stepper_state
+>>> Warning 202 "Fda_sw_29-05-09.c" Line 26(25,33): Variable never used:   position
+>>> Warning 202 "Fda_sw_29-05-09.c" Line 26(61,66): Variable never used:   temp3
+>>> Warning 202 "Fda_sw_29-05-09.c" Line 28(12,21): Variable never used:   POSITIONS
+>>> Warning 202 "Fda_sw_29-05-09.c" Line 175(12,22): Variable never used:   POSITIONS2
+      Memory usage:   ROM=14%      RAM=25% - 28%
+      0 Errors,  17 Warnings.

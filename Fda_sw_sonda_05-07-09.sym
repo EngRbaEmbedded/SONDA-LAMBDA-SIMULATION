@@ -1,0 +1,110 @@
+004-005 @READ_PROGRAM_MEMORY8.P1
+004     @WRITE_PROGRAM_MEMORY8.P2
+008     PSP_DATA
+008     lcd
+015-016 CCP_1
+015     CCP_1_LOW
+016     CCP_1_HIGH
+01B     CCP_2_LOW
+01B-01C CCP_2
+01C     CCP_2_HIGH
+020     @TRIS_C
+021     state_main
+022-023 time
+024     lcd_init.i
+024     MAIN.@SCRATCH1
+025     @PRINTF_U_75.P1
+025     lcd_init.@SCRATCH1
+025     MAIN.@SCRATCH2
+026     @PRINTF_U_75.P1
+027     lcd_putc.c
+027     @DIV88.P1
+028     @DIV88.P1
+028     lcd_gotoxy.x
+028     @delay_ms1.P1
+029     lcd_gotoxy.y
+029     @DIV88.@SCRATCH1
+02A     lcd_gotoxy.address
+02B     lcd_gotoxy.@SCRATCH1
+02C     lcd_send_byte.address
+02D     lcd_send_byte.n
+02E     lcd_read_byte.low
+02E     lcd_send_byte.@SCRATCH1
+02F     lcd_read_byte.high
+02F     lcd_send_nibble.n
+030     lcd_read_byte.@SCRATCH1
+077     @SCRATCH
+078     @SCRATCH
+078     _RETURN_
+079     @SCRATCH
+07A     @SCRATCH
+07B     @SCRATCH
+09C.6   C1OUT
+09C.7   C2OUT
+10D-10E @READ_PROGRAM_MEMORY8.P1
+10D-10E @WRITE_PROGRAM_MEMORY8.P2
+
+ROM Allocation:
+019F  @delay_ms1
+0004  LCD_INIT_STRING
+01C1  lcd_read_byte
+01B4  lcd_send_nibble
+01C0  lcd_send_byte
+01FA  lcd_init
+023D  lcd_gotoxy
+0226  lcd_putc
+02A7  MAIN
+000C  @const86
+0015  @const87
+001F  @const88
+002A  @const89
+0036  @const90
+0043  @const91
+0051  @const92
+0061  @const93
+0072  @const94
+0084  @const95
+0097  @const96
+00AB  @const97
+00C0  @const98
+00C6  @const100
+00DC  @const101
+00F2  @const102
+010C  @const107
+0132  @const108
+0158  @const109
+0177  @const110
+018D  @const111
+025B  @DIV88
+0270  @PRINTF_U_75
+02A7  @cinit
+
+Project Directory:
+    C:\Documents and Settings\RBA\Desktop\SONDA LAMBDA SIMULATION\
+
+Project Files:
+    Fda_sw_sonda_05-07-09.c
+    ..\..\..\..\Arquivos de programas\PICC\devices\16F877A.h
+    ..\..\..\..\Arquivos de programas\PICC\drivers\lcd.c
+
+Units:
+    C:\Documents and Settings\RBA\Desktop\SONDA LAMBDA SIMULATION\Fda_sw_sonda_05-07-09.c (main)
+
+Compiler Settings:
+    Processor:      PIC16F877A
+    Pointer Size:   16
+    ADC Range:      0-255
+    Opt Level:      9
+    Short,Int,Long: UNSIGNED: 1,8,16
+    Float,Double:   32,32
+
+Output Files:
+    Errors:      Fda_sw_sonda_05-07-09.err
+    Ext Symbols: Fda_sw_sonda_05-07-09.esym
+    INHX8:       Fda_sw_sonda_05-07-09.hex
+    Symbols:     Fda_sw_sonda_05-07-09.sym
+    List:        Fda_sw_sonda_05-07-09.lst
+    Debug/COFF:  Fda_sw_sonda_05-07-09.cof
+    Project:     Fda_sw_sonda_05-07-09.PJT
+    Call Tree:   Fda_sw_sonda_05-07-09.tre
+    Statistics:  Fda_sw_sonda_05-07-09.sta
